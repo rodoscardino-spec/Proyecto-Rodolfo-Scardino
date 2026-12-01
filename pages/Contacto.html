@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/styles.css">  
-    <link rel="stylesheet" href="../css/Contacto.css">
+    <link rel="stylesheet" href="/css/styles.css">  
+    <link rel="stylesheet" href="../css/Contacto.css"> 
     <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
-    <!-- <title>Talento Tech Ecommerce - Pet Shop Cocco</title>  -->
+    <title>Talento Tech Ecommerce - Pet Shop Cocco</title>  
 
     <!-- <img src="imgs/cocco_logo.jpg" class="logo" alt="Logo Talento Tech - PetShop" width="40px" height="40px"> -->
     <!-- <img src="imgs/cocco.jpg" alt="Imagen de Cocco" width="100" height="100"/> -->
@@ -20,16 +20,45 @@
 
 <body>
  
-       <!-- ================  HEADER  ==================== --> 
-   <header>Contacto</header>
+       
+    <!-- ==================== HEADER ==================== -->
+    <header class="header">
+        <a href="../index.html">
+            <img src="../img/logo1.png" class="logo" alt="Logo Talento Tech" width="40px" height="40px">
+        </a>
+        <div>
+            <ul id="navbar" class="navbar">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../pages/tienda.html">Tienda</a></li>
+                <!-- <li><a href="#">Blog</a></li> -->
+                <li><a href="#">Acerca de</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li>
+                    <a href="../pages/carrito.html">
+                        <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+                    </a>
+                </li>
+                <a href="#" id="close" class="close">
+                    <i class="far fa-times" aria-hidden="true"></i>
+                </a>
+            </ul>
+        </div>
+        <div class="mobile">
+            <a href="../pages/carrito.html">
+                <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </header>
 
-
+     <!-- ==================== FIN HEADER ==========================   -->
     <!--  ===========================  main  =======================  -->
     <Main class="contenedor">
 
             <!-- Formulario conectado a Formspree -->
             <!-- Reemplazar TU_ID_FORMSPREE con el ID obtenido en formspree.io -->
             <form action="https://formspree.io/f/xdeaelnk" method="POST" id="Contactos">
+                  <span>DEJA UN MENSAJE</span>
                 <!-- 
                 <input type="email" name="email" required />
                 <textarea name="message" required></textarea>
@@ -37,12 +66,18 @@
             </form>
                 -->
                  
-            <h3>Ingreso de datos</h3>
-
+            <h3>Queremos conocerte... por favor, ingresà tus datos</h3>
+            <!--
             <div class="form-datos">
                 <label for="apellido">Apellido</label>
                 <input type="text" id="apellido" name="apellido" placeholder="Ej:Messi" required>
             </div>  
+            -->
+            <!-- cambiè form-datos por campo-control -->
+            <div class="campo-control">
+                    <input type="text" id="tuNombre" name="nombre" placeholder="Tu Nombre">
+                    <div class="texto-error"></div>
+            </div>
 
             <div class="form-datos">
                 <label for="nombre">Nombre</label>
