@@ -1,12 +1,14 @@
-/*  -------------------   Efecto generale   --------------------------  */
-
+/* ============================================================
+   SECCIÓN FORMULARIO DE CONTACTO
+   Layout con Flexbox: formulario a la izquierda,
+   datos del equipo a la derecha
+   ============================================================ */
 
 .form-datos {
     display: flex;
     justify-content: center;
     align-items: center;
-    /* gap: 60px;  */
-    gap: 20px;
+    gap: 60px;
     margin: 30px;
     padding: 60px;
     border: 1px solid #e1e1e1;
@@ -50,14 +52,11 @@
 
 /* Altura del área de mensaje */
 .form-datos form textarea {
-    height: 150px;   
-    /*height: 300px; */
+    height: 150px;
     resize: vertical;
 }
 
-
-/*  --------------------  Fin efectos generales  ---------------------  */
-
+/* Botón de envío */
 .form-datos form button {
     background-color: #088178;
     color: white;
@@ -74,7 +73,6 @@
     background-color: #066f66;
 }
 
-
 /* Contenedor de cada campo (input + mensaje de error) */
 .campo-control {
     width: 100%;
@@ -86,7 +84,6 @@
     border-color: #ff0000;
 }
 
-
 /* Mensaje de error - oculto por defecto */
 .campo-control .texto-error {
     color: #ff0000;
@@ -95,7 +92,6 @@
     margin-bottom: 10px;
     display: none;
 }
-
 
 /* Se muestra cuando el campo tiene la clase error */
 .campo-control.error .texto-error {
@@ -108,17 +104,17 @@
    Columna derecha con foto y datos de cada contacto
    ============================================================ */
 
-.form-details .people {
+.form-datos .people {
     padding-bottom: 25px;
 }
 
-.form-details .people div {
+.form-datos .people div {
     padding-bottom: 25px;
     display: flex;
     align-items: flex-start;
 }
 
-.form-details .people div img {
+.form-datos .people div img {
     width: 65px;
     height: 65px;
     object-fit: cover;
@@ -126,14 +122,14 @@
     margin-right: 15px;
 }
 
-.form-details .people div p {
+.form-datos .people div p {
     margin: 0;
     font-size: 13px;
     line-height: 25px;
 }
 
 /* Nombre del contacto resaltado */
-.form-details .people div p span {
+.form-datos .people div p span {
     display: block;
     font-size: 16px;
     font-weight: 600;
@@ -191,71 +187,26 @@
 
 /* Tablet */
 @media (max-width: 799px) {
-    .form-details {
+    .form-datos {
         padding: 40px;
         flex-direction: column;
     }
 
-    .form-details form {
+    .form-datos form {
         width: 100%;
         margin-right: 0;
         margin-bottom: 30px;
     }
 
-    .form-details .people {
+    .form-datos .people {
         width: 100%;
     }
 }
 
 /* Mobile */
 @media (max-width: 477px) {
-    .form-details {
+    .form-datos {
         margin: 10px;
         padding: 20px 15px;
     }
 }
-
-/*  ejemplo de botòn */
-/*
-.btn-submit{
-     width: 40;
-    height: 80;
-    background-color: blue;
-    color: white;
-    border-radius: 50%; 
-    border: 2px;
-}
-
-.form-datos form button:hover {
-    background-color: #066f66;
-}
-*/
-/* Contenedor de cada campo (input + mensaje de error) */
-/*
-.campo-control {
-    width: 100%;
-}
-*/
-/* Borde rojo cuando el campo tiene error */
-/*
-.campo-control.error input,
-.campo-control.error textarea {
-    border-color: #ff0000;
-}
-*/
-/* Mensaje de error - oculto por defecto */
-/*
-.campo-control .texto-error {
-    color: #ff0000;
-    font-size: 0.8em;
-    margin-top: -15px;
-    margin-bottom: 10px;
-    display: none;
-}
-*/
-/* Se muestra cuando el campo tiene la clase error */
-/*
-.campo-control.error .texto-error {
-    display: block;
-}
-*/
