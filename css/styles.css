@@ -504,7 +504,8 @@ body {
 .banner {
     width: 100%;
     height: 40vh;
-    background-image: url(img/banner/b19.jpg);
+    /*background-image: url(img/banner/b19.jpg); */
+    background-image: url(imgs/cat-banner.jpg); 
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -619,7 +620,8 @@ body {
     justify-content: space-between;
     flex-wrap: wrap;
     align-items: center;
-    background-image: url("img/banner/banner.png");
+    /*background-image: url("img/banner/banner.png"); */
+    background-image: url("imgs/cat-banner.png"); 
     background-repeat: no-repeat;
     background-position: 20% 30%;
     background-color: #041e42;
